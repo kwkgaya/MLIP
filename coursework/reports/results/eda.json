@@ -1,0 +1,74 @@
+{
+  "shape": [
+    99998,
+    31
+  ],
+  "dtypes": {
+    "origin": "str",
+    "dest": "str",
+    "location": "str",
+    "dwell_time": "float64",
+    "on_train_bookings": "float64",
+    "on_train_forecast": "float64",
+    "off_train_bookings": "float64",
+    "off_train_forecast": "float64",
+    "temp": "float64",
+    "feels_like": "float64",
+    "temp_min": "float64",
+    "temp_max": "float64",
+    "pressure": "float64",
+    "humidity": "float64",
+    "wind_speed": "float64",
+    "rain_1h": "float64",
+    "snow_1h": "float64",
+    "clouds_all": "float64",
+    "weather_main": "str",
+    "year": "int64",
+    "month": "str",
+    "day": "str",
+    "location_hour": "int64",
+    "location_part_of_day": "str",
+    "origin_part_of_day": "str",
+    "dest_part_of_day": "str",
+    "train_route_id": "str",
+    "train_service": "int64",
+    "train_class": "str",
+    "train_amplitude_record": "float64",
+    "is_incident": "bool"
+  },
+  "missing_pct": {
+    "dwell_time": 7.93
+  },
+  "duplicates": 0,
+  "bad_temp_rows": 974,
+  "temp_max_before": 109.0,
+  "temp_max_after": 32.61,
+  "incident_rate": 0.14612292245844916,
+  "cross_feature_rate_by_quintile": [
+    0.073,
+    0.134,
+    0.145,
+    0.166,
+    0.216
+  ],
+  "station_rate_min_max": [
+    0.06452066348046107,
+    0.38533017002767894
+  ],
+  "station_counts": {
+    "DON": 12661,
+    "PBO": 11527,
+    "KGX": 8823,
+    "YRK": 8430,
+    "NNG": 7845,
+    "GRA": 7815,
+    "DAR": 7807,
+    "NCL": 7502,
+    "WKF": 7114,
+    "LDS": 5058,
+    "DHM": 4809,
+    "EDB": 4071,
+    "BWK": 3817,
+    "RET": 2719
+  }
+}
