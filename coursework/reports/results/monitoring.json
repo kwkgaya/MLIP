@@ -1,0 +1,99 @@
+[
+  {
+    "batch": "Jun 2024",
+    "rows": 5442,
+    "mean_probability": 0.146,
+    "actual_rate": 0.154,
+    "average_precision": 0.367,
+    "recall": 0.483,
+    "psi": {
+      "on_train_forecast": 0.099,
+      "off_train_forecast": 0.013,
+      "dwell_time": 0.0,
+      "feels_like": 0.295,
+      "wind_speed": 0.111,
+      "humidity": 0.066
+    },
+    "alerts": [
+      "drift:feels_like"
+    ]
+  },
+  {
+    "batch": "Jul 2024",
+    "rows": 5716,
+    "mean_probability": 0.156,
+    "actual_rate": 0.163,
+    "average_precision": 0.427,
+    "recall": 0.538,
+    "psi": {
+      "on_train_forecast": 0.049,
+      "off_train_forecast": 0.007,
+      "dwell_time": 0.003,
+      "feels_like": 0.16,
+      "wind_speed": 0.257,
+      "humidity": 0.006
+    },
+    "alerts": [
+      "drift:wind_speed"
+    ]
+  },
+  {
+    "batch": "Aug 2024",
+    "rows": 5668,
+    "mean_probability": 0.158,
+    "actual_rate": 0.163,
+    "average_precision": 0.372,
+    "recall": 0.525,
+    "psi": {
+      "on_train_forecast": 0.044,
+      "off_train_forecast": 0.026,
+      "dwell_time": 0.001,
+      "feels_like": 0.04,
+      "wind_speed": 0.119,
+      "humidity": 0.239
+    },
+    "alerts": [
+      "drift:humidity"
+    ]
+  },
+  {
+    "batch": "Sep 2024",
+    "rows": 3405,
+    "mean_probability": 0.152,
+    "actual_rate": 0.138,
+    "average_precision": 0.385,
+    "recall": 0.531,
+    "psi": {
+      "on_train_forecast": 0.007,
+      "off_train_forecast": 0.011,
+      "dwell_time": 0.013,
+      "feels_like": 0.392,
+      "wind_speed": 0.02,
+      "humidity": 0.021
+    },
+    "alerts": [
+      "drift:feels_like"
+    ]
+  },
+  {
+    "batch": "simulated surge",
+    "rows": 3405,
+    "mean_probability": 0.213,
+    "actual_rate": null,
+    "average_precision": null,
+    "recall": null,
+    "psi": {
+      "on_train_forecast": 0.337,
+      "off_train_forecast": 0.51,
+      "dwell_time": 0.013,
+      "feels_like": 0.392,
+      "wind_speed": 0.02,
+      "humidity": 0.021
+    },
+    "alerts": [
+      "drift:on_train_forecast",
+      "drift:off_train_forecast",
+      "drift:feels_like"
+    ]
+  }
+]
