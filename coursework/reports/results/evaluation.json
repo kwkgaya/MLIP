@@ -1,0 +1,276 @@
+{
+  "test": {
+    "logistic_regression": {
+      "at_cost_threshold": {
+        "threshold": 0.2,
+        "roc_auc": 0.7025,
+        "average_precision": 0.3309,
+        "brier": 0.1208,
+        "accuracy": 0.751,
+        "precision": 0.3009,
+        "recall": 0.4485,
+        "f1": 0.3602,
+        "alert_rate": 0.2329,
+        "net_benefit_gbp": 594500.0
+      },
+      "at_0.5": {
+        "threshold": 0.5,
+        "roc_auc": 0.7025,
+        "average_precision": 0.3309,
+        "brier": 0.1208,
+        "accuracy": 0.8481,
+        "precision": 0.6353,
+        "recall": 0.0661,
+        "f1": 0.1197,
+        "alert_rate": 0.0163,
+        "net_benefit_gbp": 179000.0
+      }
+    },
+    "random_forest": {
+      "at_cost_threshold": {
+        "threshold": 0.2,
+        "roc_auc": 0.7414,
+        "average_precision": 0.388,
+        "brier": 0.1156,
+        "accuracy": 0.7595,
+        "precision": 0.3291,
+        "recall": 0.5183,
+        "f1": 0.4026,
+        "alert_rate": 0.2462,
+        "net_benefit_gbp": 803500.0
+      },
+      "at_0.5": {
+        "threshold": 0.5,
+        "roc_auc": 0.7414,
+        "average_precision": 0.388,
+        "brier": 0.1156,
+        "accuracy": 0.8513,
+        "precision": 0.6509,
+        "recall": 0.1044,
+        "f1": 0.1799,
+        "alert_rate": 0.0251,
+        "net_benefit_gbp": 285750.0
+      }
+    }
+  },
+  "learning_curve": {
+    "sizes": [
+      12762,
+      25525,
+      38288,
+      51051,
+      63814
+    ],
+    "train": [
+      0.8481,
+      0.8318,
+      0.824,
+      0.8198,
+      0.8252
+    ],
+    "valid": [
+      0.3332,
+      0.3549,
+      0.3623,
+      0.3644,
+      0.3754
+    ]
+  },
+  "importance": {
+    "on_train_forecast": 0.1036,
+    "dwell_time": 0.0453,
+    "location": 0.0443,
+    "location_hour": 0.0299,
+    "off_train_forecast": 0.0246,
+    "origin": 0.0184,
+    "train_service": 0.011,
+    "train_route_id": 0.0107,
+    "day": 0.0098,
+    "dest": 0.0077
+  },
+  "stations": [
+    {
+      "station": "BWK",
+      "rows": 729,
+      "incident_rate": 0.111,
+      "alert_rate": 0.075,
+      "recall": 0.247,
+      "precision": 0.364,
+      "roc_auc": 0.684
+    },
+    {
+      "station": "WKF",
+      "rows": 1499,
+      "incident_rate": 0.06,
+      "alert_rate": 0.069,
+      "recall": 0.256,
+      "precision": 0.223,
+      "roc_auc": 0.648
+    },
+    {
+      "station": "DAR",
+      "rows": 1568,
+      "incident_rate": 0.104,
+      "alert_rate": 0.109,
+      "recall": 0.264,
+      "precision": 0.251,
+      "roc_auc": 0.675
+    },
+    {
+      "station": "NNG",
+      "rows": 1629,
+      "incident_rate": 0.124,
+      "alert_rate": 0.117,
+      "recall": 0.342,
+      "precision": 0.363,
+      "roc_auc": 0.762
+    },
+    {
+      "station": "DHM",
+      "rows": 954,
+      "incident_rate": 0.115,
+      "alert_rate": 0.132,
+      "recall": 0.355,
+      "precision": 0.31,
+      "roc_auc": 0.748
+    },
+    {
+      "station": "GRA",
+      "rows": 1556,
+      "incident_rate": 0.13,
+      "alert_rate": 0.123,
+      "recall": 0.355,
+      "precision": 0.375,
+      "roc_auc": 0.755
+    },
+    {
+      "station": "DON",
+      "rows": 2630,
+      "incident_rate": 0.129,
+      "alert_rate": 0.145,
+      "recall": 0.356,
+      "precision": 0.317,
+      "roc_auc": 0.701
+    },
+    {
+      "station": "NCL",
+      "rows": 1447,
+      "incident_rate": 0.153,
+      "alert_rate": 0.174,
+      "recall": 0.374,
+      "precision": 0.329,
+      "roc_auc": 0.68
+    },
+    {
+      "station": "RET",
+      "rows": 579,
+      "incident_rate": 0.088,
+      "alert_rate": 0.102,
+      "recall": 0.392,
+      "precision": 0.339,
+      "roc_auc": 0.779
+    },
+    {
+      "station": "PBO",
+      "rows": 2391,
+      "incident_rate": 0.165,
+      "alert_rate": 0.243,
+      "recall": 0.458,
+      "precision": 0.312,
+      "roc_auc": 0.716
+    },
+    {
+      "station": "KGX",
+      "rows": 1773,
+      "incident_rate": 0.191,
+      "alert_rate": 0.462,
+      "recall": 0.533,
+      "precision": 0.22,
+      "roc_auc": 0.576
+    },
+    {
+      "station": "EDB",
+      "rows": 832,
+      "incident_rate": 0.188,
+      "alert_rate": 0.387,
+      "recall": 0.551,
+      "precision": 0.267,
+      "roc_auc": 0.658
+    },
+    {
+      "station": "YRK",
+      "rows": 1684,
+      "incident_rate": 0.256,
+      "alert_rate": 0.618,
+      "recall": 0.828,
+      "precision": 0.343,
+      "roc_auc": 0.724
+    },
+    {
+      "station": "LDS",
+      "rows": 960,
+      "incident_rate": 0.396,
+      "alert_rate": 0.718,
+      "recall": 0.908,
+      "precision": 0.501,
+      "roc_auc": 0.775
+    }
+  ],
+  "sensitivity": [
+    {
+      "minutes": 5,
+      "effect": 0.25,
+      "threshold": 0.8,
+      "net_gbp": 0.0
+    },
+    {
+      "minutes": 5,
+      "effect": 0.5,
+      "threshold": 0.4,
+      "net_gbp": 97875.0
+    },
+    {
+      "minutes": 5,
+      "effect": 0.75,
+      "threshold": 0.267,
+      "net_gbp": 373687.5
+    },
+    {
+      "minutes": 10,
+      "effect": 0.25,
+      "threshold": 0.4,
+      "net_gbp": 97875.0
+    },
+    {
+      "minutes": 10,
+      "effect": 0.5,
+      "threshold": 0.2,
+      "net_gbp": 803500.0
+    },
+    {
+      "minutes": 10,
+      "effect": 0.75,
+      "threshold": 0.133,
+      "net_gbp": 2166500.0
+    },
+    {
+      "minutes": 20,
+      "effect": 0.25,
+      "threshold": 0.2,
+      "net_gbp": 803500.0
+    },
+    {
+      "minutes": 20,
+      "effect": 0.5,
+      "threshold": 0.1,
+      "net_gbp": 3678250.0
+    },
+    {
+      "minutes": 20,
+      "effect": 0.75,
+      "threshold": 0.067,
+      "net_gbp": 7163000.0
+    }
+  ],
+  "act_on_everything_gbp": -1105250.0
+}
