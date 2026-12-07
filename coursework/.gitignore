@@ -2,3 +2,4 @@ data/raw/
 artifacts/*.joblib
 logs/predictions.jsonl
 *.zip
+submission/

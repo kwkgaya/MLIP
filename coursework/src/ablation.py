@@ -2,14 +2,13 @@
 """Does the derived feature help? Time-ordered CV with and without it."""
 import json
 
-import joblib
 from sklearn.base import clone
 from sklearn.model_selection import TimeSeriesSplit, cross_val_score
 
 from . import config
 from .data import clean, load_raw, temporal_split
 from .features import NUMERIC
-from .train import log_experiment
+from .train import load_model, log_experiment
 
 CROSS = "passengers_per_dwell_min"
 
@@ -18,7 +17,7 @@ def run() -> dict:
     X, _, y, _ = temporal_split(clean(load_raw()))
     out = {}
     for name in ["logistic_regression", "random_forest"]:
-        model = joblib.load(config.ARTIFACT_DIR / f"{name}_v{config.MODEL_VERSION}.joblib")
+        model = load_model(name)
         for label, columns in [("with", NUMERIC),
                                ("without", [c for c in NUMERIC if c != CROSS])]:
             candidate = clone(model).set_params(

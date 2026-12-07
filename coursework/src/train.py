@@ -48,6 +48,14 @@ def log_experiment(record: dict) -> None:
         handle.write(json.dumps(record, default=str) + "\n")
 
 
+def load_model(name: str):
+    """Load a tuned model; the chosen one is stored once, as the incident model."""
+    meta = config.ARTIFACT_DIR / f"incident_model_v{config.MODEL_VERSION}.json"
+    if name == json.loads(meta.read_text())["model"]:
+        name = "incident_model"
+    return joblib.load(config.ARTIFACT_DIR / f"{name}_v{config.MODEL_VERSION}.joblib")
+
+
 def _scores(result, index=None) -> dict:
     """Mean and std of each metric from a search or cross_validate result."""
     out = {}
@@ -114,8 +122,9 @@ def run() -> dict:
     stem = f"incident_model_v{config.MODEL_VERSION}"
     joblib.dump(final, config.ARTIFACT_DIR / f"{stem}.joblib", compress=3)
     for name, estimator in tuned.items():
-        joblib.dump(estimator, config.ARTIFACT_DIR / f"{name}_v{config.MODEL_VERSION}.joblib",
-                    compress=3)
+        if name != chosen:
+            joblib.dump(estimator, config.ARTIFACT_DIR
+                        / f"{name}_v{config.MODEL_VERSION}.joblib", compress=3)
     metadata = {
         "version": config.MODEL_VERSION, "model": chosen,
         "created": datetime.now().isoformat(timespec="seconds"),

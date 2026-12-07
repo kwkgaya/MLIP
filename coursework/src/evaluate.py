@@ -19,6 +19,7 @@ from sklearn.model_selection import TimeSeriesSplit, learning_curve
 
 from . import business, config
 from .data import clean, load_raw, temporal_split
+from .train import load_model
 
 
 def metrics(y, p, threshold) -> dict:
@@ -48,7 +49,7 @@ def run() -> dict:
     training = json.loads((config.RESULTS_DIR / "training.json").read_text())
     version = config.MODEL_VERSION
     final = joblib.load(config.ARTIFACT_DIR / f"incident_model_v{version}.joblib")
-    models = {n: joblib.load(config.ARTIFACT_DIR / f"{n}_v{version}.joblib")
+    models = {n: load_model(n)
               for n in ["logistic_regression", "random_forest"]}
     threshold = training["threshold"]
     probabilities = {n: m.predict_proba(X_test)[:, 1] for n, m in models.items()}
