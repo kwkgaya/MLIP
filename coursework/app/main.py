@@ -1,3 +1,4 @@
+# AI-GENERATED: written by Claude (Anthropic) for the student, not by the student.
 """Local API and web page serving the versioned model.
 
 Run:  uvicorn app.main:app --reload      then open http://127.0.0.1:8000

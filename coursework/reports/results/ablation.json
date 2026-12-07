@@ -1,0 +1,6 @@
+{
+  "logistic_regression_with_cross": 0.3151,
+  "logistic_regression_without_cross": 0.3058,
+  "random_forest_with_cross": 0.3651,
+  "random_forest_without_cross": 0.361
+}

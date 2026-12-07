@@ -1,3 +1,4 @@
+# AI-GENERATED: written by Claude (Anthropic) for the student, not by the student.
 """Simulated production monitoring: feature drift (PSI) and monthly performance.
 
 Each held-out month is treated as a new batch arriving after deployment. A
