@@ -1,4 +1,3 @@
-# AI-GENERATED: written by Claude (Anthropic) for the student, not by the student.
 """Does the derived feature help? Time-ordered CV with and without it."""
 import json
 

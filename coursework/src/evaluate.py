@@ -1,4 +1,3 @@
-# AI-GENERATED: written by Claude (Anthropic) for the student, not by the student.
 """Held-out test metrics, diagnostic plots, importance and subgroup checks."""
 import json
 

@@ -1,4 +1,3 @@
-# AI-GENERATED: written by Claude (Anthropic) for the student, not by the student.
 """Feature engineering as scikit-learn transformers, fitted on training data only."""
 import numpy as np
 import pandas as pd

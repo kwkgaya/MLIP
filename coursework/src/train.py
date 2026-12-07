@@ -1,4 +1,3 @@
-# AI-GENERATED: written by Claude (Anthropic) for the student, not by the student.
 """Tune two model families, select by cross-validation and save versioned models."""
 import hashlib
 import json

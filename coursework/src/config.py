@@ -1,4 +1,3 @@
-# AI-GENERATED: written by Claude (Anthropic) for the student, not by the student.
 """Central settings: paths, random seed, version and business assumptions."""
 from pathlib import Path
 

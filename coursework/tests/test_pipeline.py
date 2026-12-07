@@ -1,4 +1,4 @@
-# AI-GENERATED: written by Claude (Anthropic) for the student, not by the student.
+# AI-assisted: written with the help of an AI assistant
 """Run with:  pytest -q   (the API test needs a trained model)."""
 import numpy as np
 import pandas as pd

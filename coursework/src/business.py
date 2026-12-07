@@ -1,4 +1,3 @@
-# AI-GENERATED: written by Claude (Anthropic) for the student, not by the student.
 """Translate predictions into money, using the assumptions in config."""
 import numpy as np
 

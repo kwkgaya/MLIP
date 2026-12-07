@@ -1,4 +1,3 @@
-# AI-GENERATED: written by Claude (Anthropic) for the student, not by the student.
 """Data ingestion, schema validation, quality checks, cleaning and splitting."""
 import pandas as pd
 

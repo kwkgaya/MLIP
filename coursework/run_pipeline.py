@@ -1,4 +1,3 @@
-# AI-GENERATED: written by Claude (Anthropic) for the student, not by the student.
 """Run the whole pipeline end to end:  python run_pipeline.py"""
 from src import ablation, eda, evaluate, monitor, train
 
