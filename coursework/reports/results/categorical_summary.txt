@@ -1,0 +1,13 @@
+                      count unique        top   freq
+origin                99998     28        KGX  48847
+dest                  99998     30        KGX  46131
+location              99998     14        DON  12661
+weather_main          99998     10     Clouds  66810
+month                 99998     12       July  11649
+day                   99998      7  Wednesday  14822
+location_part_of_day  99998      6       Noon  25281
+origin_part_of_day    99998      6       Noon  25491
+dest_part_of_day      99998      6      Night  24808
+train_route_id        99998     12          E  21651
+train_class           99998      1      Azuma  99998
+is_incident           99998      2      False  85386

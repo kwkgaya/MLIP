@@ -1,0 +1,32 @@
+                               0          1         2          3           4          5              6         7           8         9
+origin                       EDB        EDB       KGX        KGX         KGX        KGX            LDS       EDB         KGX       LDS
+dest                         KGX        KGX       NCL        LDS         YRK        EDB            KGX       KGX         YRK       KGX
+location                     EDB        DON       YRK        DON         GRA        YRK            DON       DON         KGX       LDS
+dwell_time                  10.0        3.0       5.0        NaN        11.0        4.0            1.0       2.0        10.0      10.0
+on_train_bookings          430.0        8.0       0.0       10.0         0.0       25.0           35.0      14.0        37.0     114.0
+on_train_forecast         455.31      10.07       0.0      12.07         0.0       37.0          44.66     15.61       43.15    154.87
+off_train_bookings           0.0       13.0       0.0       35.0         0.0       64.0            3.0      56.0         0.0       0.0
+off_train_forecast           0.0      15.85       0.0       39.5         0.0      89.73           4.87     67.03         0.0       0.0
+temp                       18.13      23.24     15.51      18.98        5.16       18.5          15.56      9.17       14.02     12.43
+feels_like                 17.77       23.5     14.81      19.31        1.24      17.63          15.44      4.42        13.7     11.95
+temp_min                   17.22      22.22     14.99      17.77        4.76      17.06          14.22      8.11       11.52     11.02
+temp_max                   19.48      23.69     16.34      19.45        5.65      19.55          15.93      9.67       15.08     17.27
+pressure                  1014.0     1014.0    1011.0     1008.0      1017.0     1033.0          998.0     986.0      1011.0    1021.0
+humidity                    68.0       72.0      65.0       91.0        92.0       47.0           87.0      85.0        85.0      85.0
+wind_speed                  2.06       5.89       7.3       0.83        5.66       2.03           6.01     13.59        3.09      2.57
+rain_1h                      0.0        0.0       0.0        0.0         0.0        0.0            0.0      1.48         0.0      0.25
+snow_1h                      0.0        0.0       0.0        0.0         0.0        0.0            0.0       0.0         0.0       0.0
+clouds_all                  40.0       92.0      87.0      100.0       100.0       45.0           93.0     100.0        75.0      75.0
+weather_main              Clouds     Clouds    Clouds     Clouds        Mist     Clouds         Clouds      Rain      Clouds      Rain
+year                        2023       2023      2024       2024        2024       2024           2023      2023        2024      2023
+month                       July       June    August  September       March  September         August  December         May     April
+day                       Monday  Wednesday    Sunday     Monday    Thursday    Tuesday        Tuesday  Saturday      Monday  Saturday
+location_hour                 13         12        20         12           0         12              7        19          23        13
+location_part_of_day        Noon       Noon     Night       Noon  Late Night       Noon  Early Morning   Evening       Night      Noon
+origin_part_of_day          Noon    Morning   Evening    Morning       Night    Morning  Early Morning   Evening       Night      Noon
+dest_part_of_day         Evening       Noon     Night       Noon  Late Night       Noon        Morning     Night  Late Night      Noon
+train_route_id                 E          E         N          D           N          S              A         E           N         A
+train_service                 17         10        29         10          36         12              9        24          36        31
+train_class                Azuma      Azuma     Azuma      Azuma       Azuma      Azuma          Azuma     Azuma       Azuma     Azuma
+train_amplitude_record -0.053943   0.064374 -0.040326  -0.304053    -0.04906   0.022541       0.123775 -0.123384    0.287834 -0.160205
+is_incident                False      False     False       True       False       True           True     False       False     False
