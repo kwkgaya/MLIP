@@ -1,0 +1,18 @@
+{
+  "version": "1.0.0",
+  "model": "random_forest",
+  "created": "2026-12-07T19:55:44",
+  "threshold": 0.2,
+  "params": {
+    "model__n_estimators": 300,
+    "model__min_samples_leaf": 5,
+    "model__max_features": "sqrt",
+    "model__max_depth": null,
+    "model__class_weight": null
+  },
+  "data_sha256": "8e4504126bf61503b0f0b1afad2f65ae3aef047f5baad233de101ed2f9bf6564",
+  "train_rows": 79767,
+  "python": "3.12.10",
+  "scikit_learn": "1.9.1",
+  "pandas": "3.1.2"
+}

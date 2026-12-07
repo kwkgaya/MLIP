@@ -1,0 +1,146 @@
+{
+  "train_rows": 79767,
+  "test_rows": 20231,
+  "train_rate": 0.143543069189013,
+  "test_rate": 0.1562947951164055,
+  "models": {
+    "baseline": {
+      "time_cv": {
+        "average_precision": {
+          "mean": 0.1447,
+          "std": 0.0164
+        },
+        "roc_auc": {
+          "mean": 0.5,
+          "std": 0.0
+        },
+        "brier": {
+          "mean": 0.1239,
+          "std": 0.0115
+        }
+      }
+    },
+    "logistic_regression": {
+      "search_space": {
+        "model__C": [
+          0.001,
+          0.003,
+          0.01,
+          0.03,
+          0.1,
+          0.3,
+          1,
+          3,
+          10
+        ],
+        "model__class_weight": [
+          null,
+          "balanced"
+        ]
+      },
+      "n_iter": 12,
+      "best_params": {
+        "model__class_weight": null,
+        "model__C": 0.1
+      },
+      "time_cv": {
+        "average_precision": {
+          "mean": 0.3151,
+          "std": 0.0166
+        },
+        "roc_auc": {
+          "mean": 0.7022,
+          "std": 0.0098
+        },
+        "brier": {
+          "mean": 0.1136,
+          "std": 0.0109
+        }
+      },
+      "stratified_cv": {
+        "average_precision": {
+          "mean": 0.3179,
+          "std": 0.0093
+        },
+        "roc_auc": {
+          "mean": 0.7103,
+          "std": 0.0066
+        },
+        "brier": {
+          "mean": 0.1122,
+          "std": 0.0008
+        }
+      },
+      "search_seconds": 31.0
+    },
+    "random_forest": {
+      "search_space": {
+        "model__n_estimators": [
+          200,
+          300
+        ],
+        "model__max_depth": [
+          8,
+          12,
+          16,
+          null
+        ],
+        "model__min_samples_leaf": [
+          2,
+          5,
+          10,
+          20,
+          50
+        ],
+        "model__max_features": [
+          "sqrt",
+          0.2,
+          0.4
+        ],
+        "model__class_weight": [
+          null,
+          "balanced_subsample"
+        ]
+      },
+      "n_iter": 12,
+      "best_params": {
+        "model__n_estimators": 300,
+        "model__min_samples_leaf": 5,
+        "model__max_features": "sqrt",
+        "model__max_depth": null,
+        "model__class_weight": null
+      },
+      "time_cv": {
+        "average_precision": {
+          "mean": 0.3651,
+          "std": 0.0136
+        },
+        "roc_auc": {
+          "mean": 0.7453,
+          "std": 0.0133
+        },
+        "brier": {
+          "mean": 0.1092,
+          "std": 0.0111
+        }
+      },
+      "stratified_cv": {
+        "average_precision": {
+          "mean": 0.3878,
+          "std": 0.0133
+        },
+        "roc_auc": {
+          "mean": 0.7655,
+          "std": 0.0066
+        },
+        "brier": {
+          "mean": 0.1062,
+          "std": 0.0009
+        }
+      },
+      "search_seconds": 990.0
+    }
+  },
+  "chosen": "random_forest",
+  "threshold": 0.2
+}
