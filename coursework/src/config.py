@@ -9,7 +9,7 @@ RESULTS_DIR = ROOT / "reports" / "results"
 LOG_DIR = ROOT / "logs"
 
 SEED = 42
-MODEL_VERSION = "1.0.0"
+MODEL_VERSION = "1.1.0"
 TARGET = "is_incident"
 # The final months are held out, imitating "train on the past, predict the future".
 TEST_START = (2024, 6)

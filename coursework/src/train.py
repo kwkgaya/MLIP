@@ -11,8 +11,9 @@ import sklearn
 from sklearn.dummy import DummyClassifier
 from sklearn.ensemble import RandomForestClassifier
 from sklearn.linear_model import LogisticRegression
-from sklearn.model_selection import (RandomizedSearchCV, StratifiedKFold,
-                                     TimeSeriesSplit, cross_validate)
+from sklearn.model_selection import (GridSearchCV, ParameterGrid,
+                                     StratifiedKFold, TimeSeriesSplit,
+                                     cross_validate)
 
 from . import business, config
 from .data import clean, load_raw, temporal_split
@@ -25,16 +26,14 @@ CANDIDATES = {
     "logistic_regression": (
         LogisticRegression(max_iter=3000),
         {"model__C": [0.001, 0.003, 0.01, 0.03, 0.1, 0.3, 1, 3, 10],
-         "model__class_weight": [None, "balanced"]},
-        12),
+         "model__class_weight": [None, "balanced"]}),
     "random_forest": (
         RandomForestClassifier(random_state=config.SEED, n_jobs=1),
         {"model__n_estimators": [200, 300],
          "model__max_depth": [8, 12, 16, None],
          "model__min_samples_leaf": [2, 5, 10, 20, 50],
          "model__max_features": ["sqrt", 0.2, 0.4],
-         "model__class_weight": [None, "balanced_subsample"]},
-        12),
+         "model__class_weight": [None, "balanced_subsample"]}),
 }
 
 
@@ -87,12 +86,12 @@ def run() -> dict:
     log_experiment({"model": "baseline", "time_cv": _scores(baseline)})
 
     tuned = {}
-    for name, (model, space, n_iter) in CANDIDATES.items():
+    for name, (model, space) in CANDIDATES.items():
         started = time.time()
-        search = RandomizedSearchCV(
-            build_pipeline(model), space, n_iter=n_iter, cv=time_cv,
-            scoring=SCORING, refit="average_precision",
-            random_state=config.SEED, n_jobs=4)
+        # Exhaustive search: every combination in the grid is evaluated.
+        search = GridSearchCV(
+            build_pipeline(model), space, cv=time_cv,
+            scoring=SCORING, refit="average_precision", n_jobs=4)
         search.fit(X_train, y_train)
         tuned[name] = search.best_estimator_
         for i, params in enumerate(search.cv_results_["params"]):
@@ -101,7 +100,8 @@ def run() -> dict:
         stratified = cross_validate(search.best_estimator_, X_train, y_train,
                                     cv=random_cv, scoring=SCORING, n_jobs=4)
         results["models"][name] = {
-            "search_space": space, "n_iter": n_iter,
+            "search_space": space,
+            "n_combinations": len(ParameterGrid(space)),
             "best_params": search.best_params_,
             "time_cv": _scores(search.cv_results_, search.best_index_),
             "stratified_cv": _scores(stratified),
